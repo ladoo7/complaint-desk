@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from desk.llm import classify_all, make_client
+from llm import classify_all, make_client
 from desk.loader import load_complaints
 from desk.report import score
 
