@@ -1,4 +1,4 @@
-from des. models import complaint
+from desK.models import complaint
 
 good = complaint(
     complaint_id="SB1001",channel="app",test="please block my card now"
